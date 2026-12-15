@@ -27,7 +27,7 @@ Native and local-first, with no personal data collected. Every app's code is pub
 
 | App | What it does | Code |
 |---|---|---|
-| [SaneBar](https://sanebar.com) | Menu bar manager for macOS | Free, [MIT](https://github.com/sane-apps/SaneBar) |
+| [SaneBar](https://sanebar.com) | Hides YouTube Shorts, Reels and endless feeds in Safari on Mac, iPhone and iPad | [100% Transparent Code](https://github.com/sane-apps/SaneBar) |
 | [SaneClip](https://saneclip.com) | Clipboard manager with local history and snippets | [100% Transparent Code](https://github.com/sane-apps/SaneClip) |
 | [SaneHosts](https://sanehosts.com) | Profile-based hosts file manager: block ads and trackers | [100% Transparent Code](https://github.com/sane-apps/SaneHosts) |
 | [SaneClick](https://saneclick.com) | Right-click scripts for Finder | [100% Transparent Code](https://github.com/sane-apps/SaneClick) |

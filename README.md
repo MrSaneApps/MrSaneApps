@@ -1,46 +1,41 @@
-# Stephan Joseph · SaneApps
+# Hi, I’m Stephan Joseph
 
-I build privacy-first apps for Mac and iPhone, and two public projects: **SaneCite**, which checks how retracted research keeps getting cited, and **Via Patrum**, a free library of the Church Fathers in fresh English.
+I build [SaneApps](https://saneapps.com) in Dahlonega, Georgia. I make privacy-first apps, study how research gets cited and publish the Church Fathers in modern English.
 
----
+<p align="center">
+  <a href="https://sanecite.com"><img src="https://saneapps.com/icons/sanecite-icon.png" width="64" height="64" alt="SaneCite"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://saneapps.com"><img src="https://saneapps.com/apple-touch-icon.png" width="72" height="72" alt="SaneApps"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://viapatrum.org"><img src="https://viapatrum.org/apple-touch-icon.png" width="64" height="64" alt="Via Patrum"></a>
+</p>
 
-## SaneCite: bringing sanity to the scientific record
+## What happens to a paper after it’s retracted?
 
-**40.7% of citations to retracted papers still treat them as support.** That is 51,626 citations made after a paper was retracted, each judged by three AI models (pending human review). SaneCite tracks retracted research that keeps spreading through the literature and publishes every result free, with open code and data.
+In the [SaneCite census](https://sanecite.com/findings), **40.7% of the 51,626 post-retraction citations that AI models could classify** still used the retracted paper as support. That figure is an AI assessment pending human review.
 
-- Read it: [sanecite.com](https://sanecite.com) · charts, case stories and lists
-- Preprint: [doi:10.31222/osf.io/uwqxa_v1](https://doi.org/10.31222/osf.io/uwqxa_v1) (MetaArXiv, 27 Oct 2026)
-- Code and data: [sanecite-retraction-census](https://github.com/MrSaneApps/sanecite-retraction-census) (MIT)
+I publish the methods, code and data so you can check the result yourself. You can also paste a DOI or bibliography into the free checker.
 
-## Via Patrum: the Church Fathers, in fresh English
+[**Check a paper**](https://sanecite.com/checker) · [Code and data](https://github.com/MrSaneApps/sanecite-retraction-census) · [Read the preprint](https://doi.org/10.31222/osf.io/uwqxa_v1)
 
-A free library of new English translations from public-domain Greek and Latin: **404 works** so far, with the Greek or Latin beside each passage, narrated read-along audio, and free EPUB, PDF and audiobook downloads.
+## What did the Church Fathers actually write?
 
-- Read and listen: [viapatrum.org](https://viapatrum.org)
-- Translations: [viapatrum-translations](https://github.com/sane-apps/viapatrum-translations) (translations CC BY 4.0, code MIT)
-- Site: [viapatrum.org](https://github.com/sane-apps/viapatrum.org)
-- The whole library as signed ZWI archives, made for [ZWIBook](https://zwibook.org): [release](https://github.com/sane-apps/viapatrum-translations/releases/tag/zwi-2026-11-06)
+I built [Via Patrum](https://viapatrum.org) so you can read these works in modern English and compare a passage with its Greek or Latin source. The books and audio are free.
 
-## Apps
+[**Start reading**](https://viapatrum.org/works/) · [Listen](https://viapatrum.org/listen/) · [Downloads](https://viapatrum.org/downloads/) · [Translations](https://github.com/sane-apps/viapatrum-translations) · [Site code](https://github.com/sane-apps/viapatrum.org)
 
-Native and local-first, with no personal data collected. Every app's code is public.
+## Can I watch a video without getting pulled into a feed?
 
-| App | What it does | Code |
-|---|---|---|
-| [SaneBar](https://sanebar.com) | Hides YouTube Shorts, Reels and endless feeds in Safari on Mac, iPhone and iPad | [100% Transparent Code](https://github.com/sane-apps/SaneBar) |
-| [SaneClip](https://saneclip.com) | Clipboard manager with local history and snippets | [100% Transparent Code](https://github.com/sane-apps/SaneClip) |
-| [SaneHosts](https://sanehosts.com) | Profile-based hosts file manager: block ads and trackers | [100% Transparent Code](https://github.com/sane-apps/SaneHosts) |
-| [SaneClick](https://saneclick.com) | Right-click scripts for Finder | [100% Transparent Code](https://github.com/sane-apps/SaneClick) |
-| [SaneSales](https://sanesales.com) | Sales tracker for Lemon Squeezy, Gumroad and Stripe, on iPhone and Mac | [MIT](https://github.com/sane-apps/SaneSales) |
-| [SaneScan](https://sanescan.saneapps.com) | Private document scanner for iPhone and iPad | [MIT](https://github.com/sane-apps/SaneScan) |
+I built [SaneBar](https://sanebar.com) to hide Shorts, Reels and endless feeds in Safari. My other apps help you find clipboard history, scan documents and automate Finder tasks on your own devices.
 
-More at [saneapps.com](https://saneapps.com).
+[**Browse all apps**](https://saneapps.com) · [Explore the code](https://github.com/sane-apps)
 
-## Support the work
+## Support my work
 
-Gifts go to SaneApps LLC and fund SaneCite, Via Patrum and SaneApps development. If you want yours to go to one of them, email hi@saneapps.com and say which.
+[**Give once or monthly**](https://github.com/sponsors/MrSaneApps) · [Pledge a larger gift](https://sanecite.com/donate#pf)
 
-- [Give on GitHub Sponsors](https://github.com/sponsors/MrSaneApps), once or monthly
-- [Pledge a larger gift](https://sanecite.com/donate)
+Gifts go to **SaneApps LLC**. They help pay expert readers at SaneCite, bring more Via Patrum books to audio and fund development of the apps. To choose one project, [email me its name](mailto:hi@saneapps.com?subject=Project%20preference) after you give.
 
-Contact: [hi@saneapps.com](mailto:hi@saneapps.com) · [@MrSaneApps](https://x.com/MrSaneApps)
+Thank you, and God bless!
+
+[hi@saneapps.com](mailto:hi@saneapps.com) · [@MrSaneApps](https://x.com/MrSaneApps)

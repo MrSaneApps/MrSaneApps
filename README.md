@@ -38,9 +38,9 @@ More at [saneapps.com](https://saneapps.com).
 
 ## Support the work
 
-I fund SaneCite and Via Patrum myself today. If they help you, you can help keep them going:
+Gifts go to SaneApps LLC and fund SaneCite, Via Patrum and SaneApps development. If you want yours to go to one of them, email hi@saneapps.com and say which.
 
-- [Back SaneCite](https://sanecite.com/donate)
-- [Sponsor on GitHub](https://github.com/sponsors/MrSaneApps)
+- [Give on GitHub Sponsors](https://github.com/sponsors/MrSaneApps), once or monthly
+- [Pledge a larger gift](https://sanecite.com/donate)
 
 Contact: [hi@saneapps.com](mailto:hi@saneapps.com) · [@MrSaneApps](https://x.com/MrSaneApps)

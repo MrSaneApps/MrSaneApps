@@ -5,14 +5,21 @@ I build [SaneApps](https://saneapps.com) in Dahlonega, Georgia. I make privacy-f
 <p align="center">
   <a href="https://sanecite.com"><img src="https://saneapps.com/icons/sanecite-icon.png" width="64" height="64" alt="SaneCite"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://saneapps.com"><img src="https://saneapps.com/apple-touch-icon.png" width="72" height="72" alt="SaneApps"></a>
+  <a href="https://saneapps.com"><img src="https://saneapps.com/apple-touch-icon.png" width="64" height="64" alt="SaneApps"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://viapatrum.org"><img src="https://viapatrum.org/apple-touch-icon.png" width="64" height="64" alt="Via Patrum"></a>
+  <a href="https://viapatrum.org"><img src="https://viapatrum.org/assets/favicon.svg" width="64" height="64" alt="Via Patrum"></a>
+</p>
+
+<p align="center">
+  <a href="https://sanecite.com/checker"><strong>Check a paper</strong></a> ·
+  <a href="https://saneapps.com"><strong>Apps</strong></a> ·
+  <a href="https://viapatrum.org/works/"><strong>Library</strong></a> ·
+  <a href="https://github.com/sponsors/MrSaneApps"><strong>Give</strong></a>
 </p>
 
 ## What happens to a paper after it’s retracted?
 
-In the [SaneCite census](https://sanecite.com/findings), **40.7% of the 51,626 post-retraction citations that AI models could classify** still used the retracted paper as support. That figure is an AI assessment pending human review.
+In the [SaneCite census](https://sanecite.com/findings), AI models classified 51,626 citations made after a paper was retracted. **40.7% still used the retracted paper as support.** That estimate awaits human review.
 
 I publish the methods, code and data so you can check the result yourself. You can also paste a DOI or bibliography into the free checker.
 
